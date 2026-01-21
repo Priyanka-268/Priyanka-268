@@ -98,6 +98,6 @@
 
 ---
 
-<p align="center">✨ Built with 💻 by <strong>Your Name</strong></p>
+<p align="center">✨ Built with 💻 by <strong>Priyanka S</strong></p>
 <p align="center">📝 Last updated on: YYYY</p>
 
