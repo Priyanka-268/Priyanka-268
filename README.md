@@ -20,7 +20,7 @@
   <tr>
     <td width="70%">
       <ul>
-        <li>👩‍🎓 Student @ <strong>M.Kumarasamy College of Enginneering</strong> | B.E / B.Tech CSE</li>
+        <li>👩‍🎓 Student @ <strong>M. Kumarasamy College of Engineering</strong> | B.E / B.Tech CSE</li>
         <li>🚀 Aspiring Full Stack Developer</li>
         <li>🌱 Currently learning: React.js, MySQL, Java / Python</li>
         <li>👯 Collaborating on Full Stack & AI-based projects</li>
@@ -51,7 +51,7 @@
   <a href="https://www.linkedin.com/in/your-linkedin" target="_blank">
     <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg">
   </a>
-  <a href="https://github.com/your-username" target="_blank">
+  <a href="https://github.com/Priyanka-268" target="_blank">
     <img width="32" src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/github.svg">
   </a>
 </p>
@@ -64,17 +64,17 @@
   <tr>
     <td>
       <img height="200"
-        src="https://github-readme-stats.vercel.app/api?username=your-username&theme=synthwave&show_icons=true&include_all_commits=true&hide_border=true" />
+        src="https://github-readme-stats.vercel.app/api?username=Priyanka-268&theme=synthwave&show_icons=true&include_all_commits=true&hide_border=true" />
     </td>
     <td>
       <img height="200"
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&langs_count=8&theme=synthwave&hide_border=true" />
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanka-268&layout=compact&langs_count=8&theme=synthwave&hide_border=true" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <img
-        src="https://streak-stats.demolab.com/?user=your-username&theme=synthwave&hide_border=true" />
+        src="https://streak-stats.demolab.com/?user=Priyanka-268&theme=synthwave&hide_border=true" />
     </td>
   </tr>
 </table>
@@ -84,7 +84,7 @@
 ## ⚡ Activity Graph
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=your-username&theme=synthwave&hide_border=true&area=true" />
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Priyanka-268&theme=synthwave&hide_border=true&area=true" />
 </p>
 
 ---
@@ -93,11 +93,10 @@
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=your-username&theme=juicyfresh&no-frame=true&column=7" />
+    src="https://github-profile-trophy.vercel.app/?username=Priyanka-268&theme=juicyfresh&no-frame=true&column=7" />
 </p>
 
 ---
 
 <p align="center">✨ Built with 💻 by <strong>Priyanka S</strong></p>
-<p align="center">📝 Last updated on: YYYY</p>
-
+<p align="center">📝 Last updated on: 2026</p>
