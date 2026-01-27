@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./your-banner.jpg" alt="banner" width="100%">
+  <img src="./priyanka_banner.png" alt="banner" width="100%">
 </div>
 
 <h1 align="center">
